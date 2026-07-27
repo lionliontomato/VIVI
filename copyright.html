@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>著作權聲明｜Viviの歌單</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 40px 20px;
+      font-family: "Zen Maru Gothic", "Noto Serif TC", serif;
+      line-height: 1.9;
+      color: #674454;
+      background:
+        radial-gradient(circle at 12% 14%, rgba(255,255,255,.96), transparent 22%),
+        radial-gradient(circle at 88% 18%, rgba(255,190,218,.58), transparent 28%),
+        radial-gradient(circle at 16% 82%, rgba(234,147,190,.26), transparent 28%),
+        linear-gradient(135deg, #fff8fc 0%, #ffe7f1 45%, #fbd8e8 72%, #fff2f8 100%);
+    }
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 34px 30px;
+      border: 1px solid rgba(184, 83, 121, .14);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, .70);
+      box-shadow: 0 18px 45px rgba(171, 80, 115, .12);
+      backdrop-filter: blur(16px);
+    }
+    h1 { margin: 0 0 24px; color: #9d506d; font-size: 28px; text-align: center; letter-spacing: .04em; }
+    h2 { margin: 30px 0 8px; color: #a65d77; font-size: 20px; }
+    p { margin: 10px 0; font-size: 16px; }
+    a { color: #9d506d; text-decoration: none; border-bottom: 1px solid rgba(184, 83, 121, .30); }
+    a:hover { opacity: .72; }
+    .back { margin-top: 36px; text-align: center; }
+    .back a { display: inline-block; padding: 10px 20px; border: 1px solid rgba(184, 83, 121, .20); border-radius: 999px; background: rgba(255, 255, 255, .50); box-shadow: 0 8px 20px rgba(171, 80, 115, .08); }
+    @media (max-width: 600px) {
+      body { padding: 24px 14px; }
+      .page { padding: 28px 20px; border-radius: 20px; }
+      h1 { font-size: 24px; }
+      h2 { font-size: 18px; }
+      p { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>著作權聲明與使用條款</h1>
+
+    <p>
+      本網站「<span id="copyrightSiteName">Viviの歌單</span>」係由作者
+      <span id="copyrightAuthor">LionLionTomato</span> 以本人原創之歌單網站架構為基礎，
+      進行客製化設計、程式調整、視覺配置、文字修改與歌單資料整理後製作而成。
+    </p>
+
+    <p>
+      本網站之網站架構、版面設計、程式撰寫與修改、視覺呈現、文字內容及資料整理方式，
+      除另有註明外，皆由作者創作與維護。
+    </p>
+
+    <p>© 2026 <span id="copyrightAuthorLine">LionLionTomato</span>. All Rights Reserved.</p>
+
+    <h2>使用限制</h2>
+    <p>
+      未經作者事前書面同意，任何人不得擅自重製、改作、散布、公開傳輸、商業使用、
+      移除作者標示，或以其他方式冒用本網站內容、網站架構或衍生模板。
+    </p>
+
+    <h2>允許範圍</h2>
+    <p>
+      歡迎個人瀏覽、分享本網站連結，或於非商業用途下引用少量內容；引用時請清楚標示來源與網站連結。
+    </p>
+
+    <h2>第三方內容說明</h2>
+    <p>
+      本網站所列之歌曲名稱、歌手名稱、音樂平台連結等，其相關權利歸原權利人所有。
+      本網站僅作為歌單整理、查詢與展示用途，不主張擁有相關歌曲、歌詞或音樂作品之權利。
+    </p>
+
+    <h2>侵權處理</h2>
+    <p>
+      如發現未經授權之抄襲、盜用、改作或商業使用行為，作者保留要求下架、停止使用、
+      公開更正、損害賠償及採取法律行動之權利。
+    </p>
+
+    <div class="back"><a href="./index.html">返回首頁</a></div>
+  </main>
+
+  <script>
+    (function () {
+      const sheetId = '1hLK365cp0Cx91_AJHuneHcQljXfLBwFy1flLgT4UbLs';
+      const callbackName = 'copyrightSheetCallback_' + Date.now();
+      const url = 'https://docs.google.com/spreadsheets/d/' + sheetId +
+        '/gviz/tq?gid=0&headers=0&tqx=out:json;responseHandler:' + callbackName + '&t=' + Date.now();
+
+      function cell(row, index) {
+        const value = row && row.c ? row.c[index] : null;
+        return value ? String(value.f || value.v || '').trim() : '';
+      }
+
+      window[callbackName] = function (response) {
+        try {
+          const rows = response && response.table && response.table.rows ? response.table.rows : [];
+          const settings = {};
+          rows.forEach(function (row) {
+            const key = cell(row, 7);
+            const value = cell(row, 8);
+            if (key && value) settings[key] = value;
+          });
+
+          const siteName = settings['網站標題'] || 'Viviの歌單';
+          document.getElementById('copyrightSiteName').textContent = siteName;
+          document.title = '著作權聲明｜' + siteName;
+        } finally {
+          delete window[callbackName];
+          const script = document.getElementById('copyrightSheetJsonp');
+          if (script) script.remove();
+        }
+      };
+
+      const script = document.createElement('script');
+      script.id = 'copyrightSheetJsonp';
+      script.src = url;
+      document.body.appendChild(script);
+    }());
+  </script>
+</body>
+</html>
